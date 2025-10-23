@@ -1,0 +1,43 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 2fr 0.5fr;
+    height: 100vh;
+    gap: 10px;
+    grid-template-areas:
+    "content1 content1 content2 content2"
+    "content3 content4 content4 content4"
+    "rodape rodape rodape rodape"
+    ;
+}
+
+.content1{
+    grid-area: content1;
+    background-color: red;
+}
+
+.content2{
+    grid-area: content2;
+    background-color: crimson;
+}
+
+.content3{
+    grid-area: content3;
+    background-color: darkred;
+}
+
+.content4{
+    grid-area: content4;
+    background-color: burlywood
+}
+
+.rodape{
+    grid-area: rodape;
+    background-color: brown
+}

@@ -1,0 +1,25 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+main{
+    background-color: aqua;
+}
+/* o media ajusta o fromato da tela conforme o dispositivo */
+@media (min-witdh:320px) and (max-witdh:768px){
+    main{
+        background-color: blue;
+        color: cyan;
+    }
+}
+
+/* TAMANHO TABLET  */
+@media (min-witdh: 769px) and (Max-witdh:1024px){
+    .container{
+        background-color: blue;
+        color: crimson;
+    }
+}

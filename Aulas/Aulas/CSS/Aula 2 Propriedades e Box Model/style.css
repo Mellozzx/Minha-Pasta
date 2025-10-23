@@ -1,0 +1,39 @@
+/* font-family serve para mudar a fonte de um codigo */
+.caixa00{
+    background-color: rgb(141, 0, 0);
+    color: rgb(255, 255, 255);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 700px;
+    height: 500px;
+    margin-bottom: 200px;/* bottom- baixo, left-esquerda, right-direita, top-cima */
+    margin-left: 350px;
+    padding: 200px;
+    box-sizing: border-box;
+    
+
+
+}
+
+.caixa01{
+    background-color: #ff0040;/* muda as cores com o "color picker do google" */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 500px;
+    height: 500px;
+}
+
+.caixa02{
+    background-color: rgb(197, 78, 108);/* ele muda as cores conforme no color picker so que com os números  */
+    color: rgb(255, 0, 64);
+    background-image: url(https://pbs.twimg.com/media/GZlm_toXAAwaY38.jpg:large);/* para colocar imagem */
+    background-position: center;/* para alinhar a imagem */
+    width: 750px;/* Muda apenas o formato da "caixa"(no caso essa é a Caixa02) */
+    height: 500px;/* Muda apenas o formato da "caixa"(no caso essa é a Caixa02) */
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+

@@ -1,0 +1,28 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/* Quando mexemos com grid ele tem um alinhamento tanto na vertical quanto na horizontal nas linhas */
+.container{
+    border: 3px solid crimson;
+    display: grid; /* Ativa o display grid */
+    grid-template-columns: 1fr 1fr 1fr;    /* Define a quantidade de colunas que teremos */
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    height: 150vh;
+    justify-items: start;/* ALINHAMENTO DOS ITENS NA HORIZONTAL */
+    align-items: stretch;/* ALINHAMENTO DOS ITENS NA VERTICAL */
+    justify-content: end;/* ALINHAMENTO DO CONTAINER NA VERTICAL */
+    align-content: end;/* ALINHAMENTO DO CONTAINER NA VERTICAL */
+    gap: 10px;
+
+}
+
+.Item{
+    border: 3px solid brown;
+    width: 200px;
+    background-color: darkred;
+    font-size: larger;
+    
+}

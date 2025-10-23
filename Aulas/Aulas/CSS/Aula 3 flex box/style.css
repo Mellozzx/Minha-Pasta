@@ -1,0 +1,39 @@
+* {
+    margin: 0%
+        /* Ele tira a margen da tela inteira */
+}
+
+.container {
+    background-color: crimson;
+    display: flex;
+    /* serve pra ativar o flexbox, e o flexbox alinha as caixas mais facilmente. */
+    height: 500px;
+    flex-direction: row;
+    justify-content: space-evenly;/* justify-content: center; = alinha os itens no centro do eixo principal */
+    /* gap: 55px;*/
+    align-items: stretch;
+}
+
+.Item{
+    border: 1px solid black;
+    padding: 25px;/* padding é o espaçamento interno dos itens*/
+}
+
+/* Row é a linha principal */
+/* eixo principal na horizontal main axis */
+/* cross axix é de cima pra baixo na vertical */
+/* flex direction altera a direção dos eixos, tanto o principal como o transversal */
+/* Row-reverse inverte o eixo principal */
+/* Column é como se virassemos o nosso container de cabeça pra baixo */
+/* column-reverse ele deixa de cabeça pra baixo e também invertido */
+/* para mexermos no alinhamento dos nossos itens do nosso eixo prncipal utilizamos "justify-content" */
+/* para dar espaçamento entre os itens do display utilizamos "gap" */
+/* flex-start é o no começo do nosso eixo principal */
+/* flex-end ele alinha os itens no final do eixo principal */
+/* space-between ele da espaçamento entre os itens, mas quando não tem nada do lado dele ele fica colado até o final da página */
+/* o space-around também da o espaçamento porem ele não deixa colado na página e também acaba aumentando um pouco do espaçamento ao redor dos itens */
+/* o space-evenly também dá o espaçamento e deixa o espaçamento igual para todos */
+/* o "align-itens mexe" no espaçamento e alinhamento do nosso eixo tranversal(cross axis) */
+/* "align-itens center alinha""os itens do eixo transversal de baixo pra cima do centro */
+/* "align-itens flex-start" alinha os itens pro começo do eixo/start */
+/* "align-itens stretch" ele adapta o tamanho dos itens para o tamanho do container */
